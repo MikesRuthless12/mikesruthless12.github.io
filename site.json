@@ -18,11 +18,11 @@
   "chips": ["Windows", "macOS", "Linux", "@hero.chipLanguages|18 languages"],
   "strings": {
     "site.tagline": "Desktop apps for producers and creators.",
-    "site.description": "Ten desktop apps for Windows, macOS and Linux: six for making music and four for the work around it. Free today; future versions may be sold.",
-    "site.price": "Every Freally app is free today, but it might not be free forever: future versions may be sold.",
+    "site.description": "Ten desktop apps for Windows, macOS and Linux: six for making music and four for the work around it. Free forever, with no ads.",
+    "site.price": "Every Freally app is free, forever: no paid tiers, no ads, nothing to buy.",
     "hero.badge": "Ten apps · one family",
     "hero.cta.apps": "See the ten apps",
     "about.title": "About Freally",
-    "footer.rights": "© 2026 Mike Weaver. All Rights Reserved. Free today; future versions may be sold."
+    "footer.rights": "© 2026 Mike Weaver. Free forever."
   }
 }
