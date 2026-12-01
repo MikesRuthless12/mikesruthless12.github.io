@@ -149,7 +149,7 @@
   "changelog.d2365b73e8bc": "**语料库门禁。** 在每次本地 CI 运行中，只要 audioTest 语料库存在，就会以只升不降的下限为标准对其评分；不存在时则显示 SKIPPED。",
   "changelog.d2a673b21c8f": "**逐块跟随宿主的速度**；自身没有速度信息的 MIDI 文件，会以你按下 START 那一刻的宿主速度复印。",
   "changelog.ee270218636c": "**工程速度只用于在相差一个八度的候选之间做决断。** 放进 90 BPM 工程的 120 BPM 乐句会按 120（四小节）读取，而不是 90（三小节）——已在 MIDI Master 的共享提取器中修复，惠及所有读取乐句的 Freally 产品。",
-  "changelog.ab8ac52d964e": "**目前免费，但不承诺永远免费。** Freally Flipcopy 目前免费，但未必永远免费：未来版本可能会出售。文档网站的每一页现在都写明了这一点。",
+  "changelog.f1906453ad5c": "**免费。** 文档网站的每一页都写明了 Freally Flipcopy 的价格：零。（此版本发布时，本条目曾说未来版本可能会出售。该说法已于 2026-11-30 撤回：Freally Flipcopy 永久免费。）",
   "changelog.b94ae64d18f3": "**代码仓库已迁移**到维护者本人的 GitHub 账户，设为私有并保留所有权利；共享的 Freally crate 来自旁边的 Freally MIDI Master 和 Freally Wavelyne；插件的网址改为文档网站的新地址。",
   "changelog.c584da8d5dfd": "**持续集成在维护者的电脑上运行**，每次推送之前都会运行——所有门禁在 Windows 上运行，Linux 门禁在 Docker Desktop 中运行——GitHub Actions 上不运行任何门禁。每个提交都带有 `[skip ci]`。（2026-09-30 曾有几个小时，仓库是公开的，每次推送都会在 GitHub 上运行 CI。）",
   "changelog.79a07e8925af": "**编辑器拥有自己的浏览器配置文件。** Flipcopy 的 WebView2 数据（`%APPDATA%\\Freally Flipcopy\\webview`）原先存放在 Freally MIDI Master 的文件夹下，而两个产品共用一个 WebView2 配置文件时，如果它们在同一个 DAW 中同时运行，可能会让彼此的编辑器变成空白。现在它是 Flipcopy 专用的了。",

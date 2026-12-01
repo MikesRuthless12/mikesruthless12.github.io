@@ -149,7 +149,7 @@
   "changelog.d2365b73e8bc": "**코퍼스 게이트.** audioTest 코퍼스가 있는 모든 로컬 CI 실행에서 오르기만 하는 하한선에 맞춰 채점하며, 없는 곳에서는 SKIPPED라고 표시합니다.",
   "changelog.d2a673b21c8f": "**호스트의 템포를 블록 단위로 따라가며**, 자체 템포가 없는 MIDI 파일은 START를 누른 순간의 호스트 템포로 복사됩니다.",
   "changelog.ee270218636c": "**세션 템포는 한 옥타브 차이로 맞서는 후보를 가를 때만 쓰입니다.** 90 BPM 세션에 놓인 120 BPM 루프는 90(3마디)이 아니라 120(4마디)으로 읽힙니다 — MIDI Master의 공유 추출기에서 고쳤으므로, 루프를 읽는 모든 Freally 제품에 적용됩니다.",
-  "changelog.ab8ac52d964e": "**지금은 무료, 영원히 무료라고 약속하지는 않습니다.** Freally Flipcopy는 지금은 무료이지만 영원히 무료가 아닐 수도 있습니다. 향후 버전은 판매될 수 있습니다. 이제 문서 사이트의 모든 페이지에 이 내용이 적혀 있습니다.",
+  "changelog.f1906453ad5c": "**무료.** 문서 사이트의 모든 페이지에 Freally Flipcopy의 가격이 적혀 있습니다. 가격은 없습니다. (이 버전이 나왔을 때 이 항목에는 향후 버전이 판매될 수 있다고 적혀 있었습니다. 이는 2026-11-30에 철회되었습니다. Freally Flipcopy는 영원히 무료입니다.)",
   "changelog.b94ae64d18f3": "**저장소가 이전되었습니다.** 관리자 본인의 GitHub 계정으로 옮겼으며 비공개이고 모든 권리를 보유합니다. 공유 Freally 크레이트는 옆의 Freally MIDI Master와 Freally Wavelyne에서 가져오고, 플러그인의 웹 주소는 문서 사이트의 새 주소입니다.",
   "changelog.c584da8d5dfd": "**지속적 통합은 관리자의 컴퓨터에서 실행됩니다.** 푸시하기 전마다 모든 게이트를 Windows에서, Linux 게이트는 Docker Desktop에서 실행하며, GitHub Actions에서는 아무것도 실행하지 않습니다. 모든 커밋에는 `[skip ci]`가 붙습니다. (2026-09-30에 몇 시간 동안은 저장소가 공개되어 있었고, 푸시할 때마다 GitHub에서 CI가 실행되었습니다.)",
   "changelog.79a07e8925af": "**편집기가 자체 브라우저 프로필을 갖게 되었습니다.** Flipcopy의 WebView2 데이터(`%APPDATA%\\Freally Flipcopy\\webview`)가 Freally MIDI Master의 폴더 아래에 저장되어 있었는데, 두 제품이 하나의 WebView2 프로필을 함께 쓰면 같은 DAW에서 둘 다 실행할 때 서로의 편집기가 빈 화면이 될 수 있습니다. 이제는 Flipcopy만의 프로필입니다.",
