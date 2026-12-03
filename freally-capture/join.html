@@ -4,6 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
+    <!-- An invite link can carry its key in the address (older ?token=
+         links), so this page never sends its address on, and it runs only
+         what it ships: its own scripts and styles, PeerJS's signalling
+         server, the camera and mic as blob:/mediastream:. It had neither
+         (Gemini's review, S-43). WebRTC's own connections are not CSP's. -->
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
     <title>Join a Freally Capture session</title>
     <meta
       name="description"
@@ -91,7 +101,7 @@
     <footer class="site-footer">
       <div class="site-footer-inner">
         <p data-i18n="footer.licence">
-          Proprietary — All Rights Reserved. © Mike Weaver. Free to use today; future versions may be sold. Not open source.
+          Free software under the GNU GPL, version 3. © Mike Weaver. Free to use, forever.
         </p>
         <p data-i18n="footer.yours">
           What you record and stream is yours, and so is the responsibility for it. Freally Capture's author never receives, stores or relays any of it.
@@ -177,8 +187,14 @@
       // a fragment, and every scanned QR said "No invite in this link".
       function parseToken(input) {
         const match = (input || "").match(/[?&#]token=([^&\s]+)/);
-        if (match) return decodeURIComponent(match[1]);
-        return null;
+        if (!match) return null;
+        // A malformed escape (`%ZZ`) threw here, before any listener was
+        // attached, and the page was dead (Gemini's review, B-42).
+        try {
+          return decodeURIComponent(match[1]);
+        } catch {
+          return null;
+        }
       }
 
       function resolveInvite(token, now) {
@@ -206,8 +222,10 @@
 
       // Offer the native deep link for anyone who has the app installed — so a
       // machine that scanned the QR (or opened this URL) isn't forced through
-      // the browser guest.
-      if (token) {
+      // the browser guest. Only for an invite that reads and has not expired:
+      // it was offered for any token, malformed or expired (Gemini's review,
+      // S-45).
+      if (inviteNow().ok) {
         const appLink = $("appLink");
         appLink.href = "freally://join?token=" + encodeURIComponent(token);
         $("appLinkWrap").hidden = false;
@@ -257,6 +275,16 @@
         }
       }
 
+      // After a session ends, its message stays on screen ("You left", "The
+      // host ended the session"): Join is offered again while the invite is
+      // good, and only an invite that is no longer good says so instead.
+      // describeInvite() here overwrote every such message with "You're
+      // invited" (Gemini's review, B-42).
+      function settleInvite() {
+        if (inviteNow().ok) joinBtn.disabled = false;
+        else describeInvite();
+      }
+
       function renderMute() {
         if (hostGate) {
           muteBtn.textContent = T("join.button.mutedByHost", "Muted by the host");
@@ -292,6 +320,12 @@
           // Best-effort teardown.
         }
         live = null;
+        // The session's cue and green-room banner go with it (Gemini's
+        // review, B-42: the countdown ran on and both stayed up).
+        if (cueTimer) window.clearInterval(cueTimer);
+        cueTimer = null;
+        $("cueBanner").hidden = true;
+        $("greenBanner").hidden = true;
         $("videos").style.display = "none";
         $("hostShareWrap").hidden = true;
         muteBtn.hidden = true;
@@ -321,7 +355,7 @@
               "Couldn't reconnect — reload this page while your invite is still valid to rejoin.",
             ),
           );
-          describeInvite();
+          settleInvite();
           return;
         }
         const delaySec = Math.min(Math.pow(2, attempt), 30);
@@ -436,7 +470,14 @@
                   : T("join.status.hostUnmuted", "The host unmuted you."),
               );
             } else if (msg.t === "cue") {
-              showCue(msg.text, typeof msg.seconds === "number" ? msg.seconds : null);
+              // Finite, and an hour at most: Infinity or NaN passed the
+              // typeof test and the cue never left the screen (Gemini's
+              // review, S-40; the desktop's parseControl does the same).
+              const s = msg.seconds;
+              showCue(
+                msg.text,
+                typeof s === "number" && Number.isFinite(s) ? Math.min(Math.max(s, 0), 3600) : null,
+              );
             } else if (msg.t === "greenRoom") {
               showGreenRoom(!!msg.staged);
             } else if (msg.t === "bye") {
@@ -458,7 +499,7 @@
                     ? T("join.status.banned", "The host removed you from this session.")
                     : T("join.status.ended", "The host ended the session."),
               );
-              describeInvite();
+              settleInvite();
               return;
             }
             teardown();
@@ -577,7 +618,7 @@
         cancelRejoin();
         teardown();
         say(() => T("join.status.left", "You left the session."));
-        describeInvite();
+        settleInvite();
       });
 
       // A change of language repaints everything this script wrote.
