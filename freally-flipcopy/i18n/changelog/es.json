@@ -1,4 +1,8 @@
 {
+  "changelog.69c6a54708de": "[Sin publicar]",
+  "changelog.f3ec8e880a46": "Licencia",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only desde el 2026-12-04, con una licencia comercial de código cerrado a petición** (freallyproducts@gmail.com). Sigue siendo gratuito para todos, para siempre. Las versiones publicadas antes conservan la licencia con la que se publicaron.",
+  "changelog.e11730432e3f": "El acuerdo de licencia se muestra una vez más en el próximo inicio, porque su texto cambió.",
   "changelog.b459f6095def": "[1.0.0-beta] — 2026-10-24 — Beta: reforzada",
   "changelog.af3a7d02ce5b": "Cada copia va en ambos sentidos, cada caso límite que el producto promete manejar tiene una prueba, un fallo hace fracasar una copia y nunca la ventana, y Flipcopy ahora puede avisarte cuando sale una versión nueva, si se lo pides.",
   "changelog.6b02e0d363a4": "Añadido",
@@ -191,9 +195,5 @@
   "changelog.8f6fb4eb7f42": "Seguridad",
   "changelog.09dd8d0ea4e1": "El editor carga solo la página compilada en el binario, bajo una Content Security Policy estricta; su puente responde solo al `POST` JSON de la propia página, rechaza todo lo que supere 64 KiB y cualquier ruta con `..`, y antes de aceptarse el acuerdo responde solo a una lista permitida de comandos. Las compilaciones de lanzamiento no abren DevTools ni ningún puerto de depuración remota.",
   "changelog.e06fbd4d3359": "Ningún código de red en el plugin ni en la app independiente, comprobado por el compilador (`clippy.toml`) y el grafo de dependencias (`scripts/check-denylist.mjs`).",
-  "changelog.70e17daefb45": "Los archivos que Flipcopy guarda en tu carpeta de datos de la aplicación (la respuesta al acuerdo y las preferencias) se leen con un límite de tamaño y se escriben de forma atómica, así que un archivo dañado o editado a mano se carga como los valores predeterminados y un fallo nunca deja medio archivo.",
-  "changelog.69c6a54708de": "[Sin publicar]",
-  "changelog.f3ec8e880a46": "Licencia",
-  "changelog.aa782337ef3c": "**AGPL-3.0-only desde el 2026-12-04, con una licencia comercial de código cerrado a petición** (freallyproducts@gmail.com). Sigue siendo gratuito para todos, para siempre. Las versiones publicadas antes conservan la licencia con la que se publicaron.",
-  "changelog.e11730432e3f": "El acuerdo de licencia se muestra una vez más en el próximo inicio, porque su texto cambió."
+  "changelog.70e17daefb45": "Los archivos que Flipcopy guarda en tu carpeta de datos de la aplicación (la respuesta al acuerdo y las preferencias) se leen con un límite de tamaño y se escriben de forma atómica, así que un archivo dañado o editado a mano se carga como los valores predeterminados y un fallo nunca deja medio archivo."
 }

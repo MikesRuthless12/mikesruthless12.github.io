@@ -1,4 +1,8 @@
 {
+  "changelog.69c6a54708de": "[Unveröffentlicht]",
+  "changelog.f3ec8e880a46": "Lizenz",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only ab 2026-12-04, mit einer kommerziellen Closed-Source-Lizenz auf Anfrage** (freallyproducts@gmail.com). Es bleibt für alle kostenlos, für immer. Früher veröffentlichte Versionen behalten die Lizenz, unter der sie erschienen sind.",
+  "changelog.e11730432e3f": "Die Lizenzvereinbarung wird beim nächsten Start noch einmal angezeigt, da sich ihr Wortlaut geändert hat.",
   "changelog.b459f6095def": "[1.0.0-beta] — 2026-10-24 — Beta: Gehärtet",
   "changelog.af3a7d02ce5b": "Jede Kopie geht in beide Richtungen, jeder Grenzfall, den das Produkt zu meistern verspricht, hat einen Test, ein Absturz lässt eine Kopie scheitern und nie das Fenster, und Flipcopy kann dir jetzt sagen, wenn eine neue Version erschienen ist, wenn du es darum bittest.",
   "changelog.6b02e0d363a4": "Hinzugefügt",
@@ -191,9 +195,5 @@
   "changelog.8f6fb4eb7f42": "Sicherheit",
   "changelog.09dd8d0ea4e1": "Der Editor lädt nur die ins Binary einkompilierte Seite, unter einer strengen Content Security Policy; seine Bridge beantwortet nur den JSON-`POST` der Seite selbst, lehnt alles über 64 KiB und jeden Pfad mit `..` ab und beantwortet, bevor der Vertrag akzeptiert ist, nur Befehle von einer Positivliste. Release-Builds öffnen keine DevTools und keinen Remote-Debugging-Port.",
   "changelog.e06fbd4d3359": "Kein Netzwerkcode im Plugin oder in der eigenständigen App, geprüft durch den Compiler (`clippy.toml`) und den Abhängigkeitsgraphen (`scripts/check-denylist.mjs`).",
-  "changelog.70e17daefb45": "Die Dateien, die Flipcopy in deinem App-Daten-Ordner ablegt (die Antwort zum Vertrag und die Einstellungen), werden mit einer Größenobergrenze gelesen und atomar geschrieben, sodass eine beschädigte oder von Hand bearbeitete Datei als Standardwerte geladen wird und ein Absturz nie eine halbe Datei hinterlässt.",
-  "changelog.69c6a54708de": "[Unveröffentlicht]",
-  "changelog.f3ec8e880a46": "Lizenz",
-  "changelog.aa782337ef3c": "**AGPL-3.0-only ab 2026-12-04, mit einer kommerziellen Closed-Source-Lizenz auf Anfrage** (freallyproducts@gmail.com). Es bleibt für alle kostenlos, für immer. Früher veröffentlichte Versionen behalten die Lizenz, unter der sie erschienen sind.",
-  "changelog.e11730432e3f": "Die Lizenzvereinbarung wird beim nächsten Start noch einmal angezeigt, da sich ihr Wortlaut geändert hat."
+  "changelog.70e17daefb45": "Die Dateien, die Flipcopy in deinem App-Daten-Ordner ablegt (die Antwort zum Vertrag und die Einstellungen), werden mit einer Größenobergrenze gelesen und atomar geschrieben, sodass eine beschädigte oder von Hand bearbeitete Datei als Standardwerte geladen wird und ein Absturz nie eine halbe Datei hinterlässt."
 }

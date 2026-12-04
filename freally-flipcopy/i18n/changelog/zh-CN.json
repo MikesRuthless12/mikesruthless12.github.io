@@ -1,4 +1,8 @@
 {
+  "changelog.69c6a54708de": "[未发布]",
+  "changelog.f3ec8e880a46": "许可证",
+  "changelog.aa782337ef3c": "**自 2026-12-04 起采用 AGPL-3.0-only，并可应要求提供闭源商业许可证**（freallyproducts@gmail.com）。它对所有人永久免费。此前发布的版本保留其发布时的许可证。",
+  "changelog.e11730432e3f": "由于措辞有变，下次启动时会再显示一次许可协议。",
   "changelog.b459f6095def": "[1.0.0-beta] — 2026-10-24 — Beta：加固",
   "changelog.af3a7d02ce5b": "每一份复印件都能双向往返，产品承诺处理的每个边界情况都有测试，一次崩溃只会让一份复印件失败，绝不会拖垮窗口；而且只要你愿意，Flipcopy 现在可以在新版本发布时告诉你。",
   "changelog.6b02e0d363a4": "新增",
@@ -191,9 +195,5 @@
   "changelog.8f6fb4eb7f42": "安全",
   "changelog.09dd8d0ea4e1": "编辑器在严格的内容安全策略（Content Security Policy）下，只加载编译进二进制文件的页面；它的桥接层只响应页面自己的 JSON `POST`，拒绝任何超过 64 KiB 的请求和任何含 `..` 的路径，并且在接受协议之前只响应允许列表中的命令。发布构建不会打开 DevTools，也不会打开远程调试端口。",
   "changelog.e06fbd4d3359": "插件和独立应用中没有任何联网代码，由编译器（`clippy.toml`）和依赖图（`scripts/check-denylist.mjs`）检查。",
-  "changelog.70e17daefb45": "Flipcopy 保存在你的应用数据文件夹中的文件（协议回答和偏好设置）在读取时有大小上限，并以原子方式写入，因此损坏或被手动编辑的文件会按默认值加载，崩溃也绝不会留下写了一半的文件。",
-  "changelog.69c6a54708de": "[未发布]",
-  "changelog.f3ec8e880a46": "许可证",
-  "changelog.aa782337ef3c": "**自 2026-12-04 起采用 AGPL-3.0-only，并可应要求提供闭源商业许可证**（freallyproducts@gmail.com）。它对所有人永久免费。此前发布的版本保留其发布时的许可证。",
-  "changelog.e11730432e3f": "由于措辞有变，下次启动时会再显示一次许可协议。"
+  "changelog.70e17daefb45": "Flipcopy 保存在你的应用数据文件夹中的文件（协议回答和偏好设置）在读取时有大小上限，并以原子方式写入，因此损坏或被手动编辑的文件会按默认值加载，崩溃也绝不会留下写了一半的文件。"
 }
