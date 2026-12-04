@@ -191,5 +191,9 @@
   "changelog.8f6fb4eb7f42": "Bảo mật",
   "changelog.09dd8d0ea4e1": "Giao diện chỉ tải trang đã được biên dịch vào tệp nhị phân, dưới một Content Security Policy nghiêm ngặt; cầu nối của nó chỉ trả lời yêu cầu JSON `POST` của chính trang đó, từ chối mọi thứ trên 64 KiB và mọi đường dẫn chứa `..`, và trước khi thỏa thuận được chấp nhận thì chỉ trả lời một danh sách lệnh được cho phép. Bản dựng phát hành không mở DevTools và không mở cổng gỡ lỗi từ xa.",
   "changelog.e06fbd4d3359": "Không có mã mạng trong plugin hay ứng dụng độc lập, được trình biên dịch (`clippy.toml`) và đồ thị phụ thuộc (`scripts/check-denylist.mjs`) kiểm tra.",
-  "changelog.70e17daefb45": "Các tệp mà Flipcopy lưu trong thư mục dữ liệu ứng dụng của bạn (câu trả lời cho thỏa thuận và các tùy chọn) được đọc với giới hạn kích thước và được ghi nguyên tử, nên một tệp bị hỏng hoặc bị sửa tay sẽ được tải như giá trị mặc định và một sự cố không bao giờ để lại nửa tệp."
+  "changelog.70e17daefb45": "Các tệp mà Flipcopy lưu trong thư mục dữ liệu ứng dụng của bạn (câu trả lời cho thỏa thuận và các tùy chọn) được đọc với giới hạn kích thước và được ghi nguyên tử, nên một tệp bị hỏng hoặc bị sửa tay sẽ được tải như giá trị mặc định và một sự cố không bao giờ để lại nửa tệp.",
+  "changelog.69c6a54708de": "[Chưa phát hành]",
+  "changelog.f3ec8e880a46": "Giấy phép",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only từ 2026-12-04, kèm giấy phép thương mại mã nguồn đóng theo yêu cầu** (freallyproducts@gmail.com). Vẫn miễn phí cho mọi người, mãi mãi. Các phiên bản phát hành trước đó giữ nguyên giấy phép khi được phát hành.",
+  "changelog.e11730432e3f": "Thỏa thuận cấp phép sẽ hiện thêm một lần ở lần khởi động tới, vì nội dung của nó đã thay đổi."
 }

@@ -15,5 +15,10 @@ window.FREALLY_SEARCH_INDEX = [
   "url": "documentation.html#verify",
   "heading": "Checking an official image",
   "text": "Every official image is built from the public source, and the build is reproducible: the same commit gives the same bootloader and the same image, byte for byte, apart from the image's signature. To check one, check out the version's tag, run cargo xtask hashes --unsigned, and compare the two SHA-256 sums on its release line (the bootloader's, and the image's with its signature left out) with the ones published beside the image. They must be equal. Then the signature: the bootloader refuses any image not signed by a key it trusts, and says so on the screen. A changed byte anywhere in the image is caught before Freally OS starts."
+ },
+ {
+  "url": "changelog.html#unreleased-licence",
+  "heading": "Licence",
+  "text": "AGPL-3.0-only from 2026-12-04, with a closed-source commercial licence on request (freallyproducts@gmail.com). It stays free for everyone, forever. Versions published before this keep the licence they were published with."
  }
 ];

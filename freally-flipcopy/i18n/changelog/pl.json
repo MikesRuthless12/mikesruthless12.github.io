@@ -191,5 +191,9 @@
   "changelog.8f6fb4eb7f42": "Bezpieczeństwo",
   "changelog.09dd8d0ea4e1": "Edytor wczytuje tylko stronę wkompilowaną w plik binarny, pod ścisłą polityką Content Security Policy; jego most odpowiada wyłącznie na własne żądania JSON `POST` tej strony, odrzuca wszystko powyżej 64 KiB i każdą ścieżkę zawierającą `..`, a przed zaakceptowaniem umowy odpowiada tylko na polecenia z listy dozwolonych. Kompilacje wydań nie otwierają DevTools ani portu zdalnego debugowania.",
   "changelog.e06fbd4d3359": "Brak kodu sieciowego we wtyczce i samodzielnej aplikacji, co sprawdzają kompilator (`clippy.toml`) i graf zależności (`scripts/check-denylist.mjs`).",
-  "changelog.70e17daefb45": "Pliki, które Flipcopy przechowuje w folderze danych aplikacji (odpowiedź na umowę i preferencje), są odczytywane z limitem rozmiaru i zapisywane atomowo, więc uszkodzony lub ręcznie zmieniony plik wczytuje się jako ustawienia domyślne, a awaria nigdy nie zostawia połowy pliku."
+  "changelog.70e17daefb45": "Pliki, które Flipcopy przechowuje w folderze danych aplikacji (odpowiedź na umowę i preferencje), są odczytywane z limitem rozmiaru i zapisywane atomowo, więc uszkodzony lub ręcznie zmieniony plik wczytuje się jako ustawienia domyślne, a awaria nigdy nie zostawia połowy pliku.",
+  "changelog.69c6a54708de": "[Niewydane]",
+  "changelog.f3ec8e880a46": "Licencja",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only od 2026-12-04, z komercyjną licencją o zamkniętym kodzie na życzenie** (freallyproducts@gmail.com). Oprogramowanie pozostaje bezpłatne dla wszystkich, na zawsze. Wersje opublikowane wcześniej zachowują licencję, na której je opublikowano.",
+  "changelog.e11730432e3f": "Umowa licencyjna pojawi się jeszcze raz przy następnym uruchomieniu, ponieważ zmieniło się jej brzmienie."
 }

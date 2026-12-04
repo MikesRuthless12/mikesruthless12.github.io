@@ -178,7 +178,7 @@
   "featuresPage.why.rules.body": "すべてのパート、すべての運指、すべての動きはルールから生まれ、モデルはどこにもありません。同じスタイルと同じシードなら、毎回同じパートになります。",
   "featuresPage.why.rules.title": "モデルではなく、ルール",
   "featuresPage.why.title": "なぜこう作られているのか",
-  "footer.licence": "独自ライセンス — 全著作権所有。© 2026 Mike Weaver（屋号 Havoc Software）。オープンソースではありません。",
+  "footer.licence": "GNU AGPL バージョン 3 の自由ソフトウェア。© Mike Weaver。ずっと無料で使用できます。",
   "footer.yours": "あなたが生成して DAW にドラッグした MIDI は、あなたのものです。Handscore の作者はその所有権を一切主張しません。",
   "hero.chipStandalone": "スタンドアロン",
   "hero.cycle": "それから DAW にドラッグする。|すべての音符を読む。|弾き方を学ぶ。",

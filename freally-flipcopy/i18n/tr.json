@@ -65,7 +65,7 @@
   "honest.downloads.body": "Bu sayfada beta yok, önizleme sürümü yok, erken erişim yok. Yarı yarıya çalışan bir fotokopi makinesi, henüz var olmayan birinden daha kötüdür.",
   "honest.network.title": "Asla çevrimiçi olmaz",
   "honest.network.body": "Eklenti ve bağımsız uygulama hiçbir ağ kodu içermez ve herhangi biri eklenirse bir derleme kontrolü başarısız olur. Tek istisna, siz evet demedikçe kapalı kalan bir güncelleme denetimidir: ayrı bir program herkese açık tek bir dosyayı okur ve Flipcopy yalnızca yeni bir sürümün çıktığını söyler.",
-  "footer.licence": "Özel mülk yazılım — Tüm Hakları Saklıdır. © Mike Weaver. Kullanımı sonsuza dek ücretsizdir. Henüz açık kaynak değildir.",
+  "footer.licence": "GNU AGPL sürüm 3 kapsamında özgür yazılım. © Mike Weaver. Kullanımı sonsuza dek ücretsizdir.",
   "footer.yours": "Yaptığınız kopyalar, kopyaladığınız dosyaları kullanma hakkınız olduğu ölçüde sizindir. Flipcopy'nin yazarı bunlar üzerinde hiçbir hak iddia etmez.",
   "docs.intro": "Bu, Flipcopy’nin kılavuzudur: pencerenin her parçası, her ayar ve her tuş, her yönergenin yanında açıklamalı bir ekran görüntüsüyle. Kılavuz her sürümle büyür.",
   "docs.start.title": "Başlarken",

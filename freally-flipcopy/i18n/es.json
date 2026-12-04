@@ -173,7 +173,7 @@
   "featuresPage.why.tempo.body": "El plugin lee el tempo de tu proyecto y nunca lo cambia, y cada tempo que imprime Flipcopy indica de dónde salió: el loop, el archivo, su nombre, tu DAW o tú.",
   "featuresPage.why.tempo.title": "Sigue a tu DAW",
   "featuresPage.why.title": "Por qué está hecho así",
-  "footer.licence": "Propietario — Todos los derechos reservados. © Mike Weaver. De uso gratuito para siempre. Aún no es de código abierto.",
+  "footer.licence": "Software libre bajo la GNU AGPL, versión 3. © Mike Weaver. De uso gratuito para siempre.",
   "footer.yours": "Las copias que haces son tuyas, en la medida en que los archivos que copiaste fueran tuyos para usar. El autor de Flipcopy no reclama ninguna propiedad sobre ellas.",
   "hero.chipStandalone": "Independiente",
   "hero.cycle": "Arrastra la copia.|Arrastra el MIDI.|Arrastra el audio.",

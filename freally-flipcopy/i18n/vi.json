@@ -65,7 +65,7 @@
   "honest.downloads.body": "Không có bản beta trên trang này, không có bản dựng thử, không có quyền truy cập sớm. Một máy photocopy chạy nửa vời còn tệ hơn một máy chưa tồn tại.",
   "honest.network.title": "Nó không bao giờ lên mạng",
   "honest.network.body": "Plugin và ứng dụng độc lập hoàn toàn không chứa mã mạng nào, và một cổng kiểm tra khi dựng sẽ thất bại nếu có mã như vậy được thêm vào. Ngoại lệ duy nhất là tính năng kiểm tra cập nhật, tắt cho đến khi bạn đồng ý: một chương trình riêng biệt đọc một tệp công khai duy nhất, và Flipcopy chỉ báo cho bạn biết đã có phiên bản mới.",
-  "footer.licence": "Phần mềm độc quyền — Bảo lưu mọi quyền. © Mike Weaver. Miễn phí sử dụng mãi mãi. Chưa phải mã nguồn mở.",
+  "footer.licence": "Phần mềm tự do theo giấy phép GNU AGPL, phiên bản 3. © Mike Weaver. Miễn phí sử dụng mãi mãi.",
   "footer.yours": "Những bản sao bạn tạo ra là của bạn, miễn là các tệp bạn sao chép vốn thuộc quyền sử dụng của bạn. Tác giả của Flipcopy không nhận bất kỳ quyền sở hữu nào đối với chúng.",
   "docs.intro": "Đây là tài liệu hướng dẫn của Flipcopy: mọi phần của cửa sổ, mọi cài đặt và mọi phím, kèm một ảnh chụp màn hình có chú thích bên cạnh mỗi thao tác. Tài liệu lớn dần theo từng phiên bản.",
   "docs.start.title": "Bắt đầu",

@@ -1,4 +1,8 @@
 {
+  "changelog.69c6a54708de": "[Unreleased]",
+  "changelog.f3ec8e880a46": "Licence",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only from 2026-12-04, with a closed-source commercial licence on request** (freallyproducts@gmail.com). It stays free for everyone, forever. Versions published before this keep the licence they were published with.",
+  "changelog.e11730432e3f": "The licence agreement is shown once more at the next start, since its wording changed.",
   "changelog.0e964d56aaea": "[0.15.0] - 2026-10-25",
   "changelog.8fdd7a6e2a53": "Your own music. Drop a recording or a MIDI file onto Handscore, or press Open…, and only the parts it really holds come on stage — usually its melody and chords, sometimes a bass or a counter-melody — played by the hands, engraved on their sheets and ready to drag into your DAW. A recording plays under its parts, from the recording alone to the parts alone. Bring a sheet up close across the whole window to read it, watch the hands from close by with the new hand shots, give the drums the Re-roll, Re-Dream and Lock every part has, and in a lesson press Show me to watch a step played before you play it.",
   "changelog.6b02e0d363a4": "Added",

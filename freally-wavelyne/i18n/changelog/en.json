@@ -1,4 +1,8 @@
 {
+  "changelog.69c6a54708de": "[Unreleased]",
+  "changelog.f3ec8e880a46": "Licence",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only from 2026-12-04, with a closed-source commercial licence on request** (freallyproducts@gmail.com). It stays free for everyone, forever. Versions published before this keep the licence they were published with.",
+  "changelog.e11730432e3f": "The licence agreement is shown once more at the next start, since its wording changed.",
   "changelog.2bc3c69f522f": "[0.20.0] — 2026-11-15",
   "changelog.24b922b53435": "**The studio's own effects, rebuilt to the best of their kind, and a wavetable synth — there are no downloads yet.** Every equaliser, compressor, limiter, gate, saturator, echo, reverb, modulation effect and amp in Wavelyne is rebuilt here, each with a face of its own and a factory library as large as the best of its kind. Five devices are new: Wavelyne Resonance, Wavelyne Shaper, Wavelyne Voice Changer, Wavelyne Echo Reverb and Wavelyne Wavetable. **NINETY OF THE NINETY-SIX ARE BUILT** now.",
   "changelog.6b02e0d363a4": "Added",

@@ -191,5 +191,9 @@
   "changelog.8f6fb4eb7f42": "Beveiliging",
   "changelog.09dd8d0ea4e1": "De editor laadt alleen de pagina die in de binary is gecompileerd, onder een strikte Content Security Policy; zijn bridge beantwoordt alleen de eigen JSON-`POST` van de pagina, weigert alles boven 64 KiB en elk pad met `..`, en beantwoordt vóór het accepteren van de overeenkomst alleen een toegestane lijst opdrachten. Releasebuilds openen geen DevTools en geen poort voor externe debugging.",
   "changelog.e06fbd4d3359": "Geen netwerkcode in de plug-in of de losse app, gecontroleerd door de compiler (`clippy.toml`) en de afhankelijkheidsgraaf (`scripts/check-denylist.mjs`).",
-  "changelog.70e17daefb45": "De bestanden die Flipcopy in je app-datamap bewaart (het antwoord op de overeenkomst en de voorkeuren) worden gelezen met een groottegrens en atomair geschreven, zodat een beschadigd of met de hand bewerkt bestand als de standaardinstellingen laadt en een crash nooit een half bestand achterlaat."
+  "changelog.70e17daefb45": "De bestanden die Flipcopy in je app-datamap bewaart (het antwoord op de overeenkomst en de voorkeuren) worden gelezen met een groottegrens en atomair geschreven, zodat een beschadigd of met de hand bewerkt bestand als de standaardinstellingen laadt en een crash nooit een half bestand achterlaat.",
+  "changelog.69c6a54708de": "[Nog niet uitgebracht]",
+  "changelog.f3ec8e880a46": "Licentie",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only vanaf 2026-12-04, met een commerciële closed-sourcelicentie op aanvraag** (freallyproducts@gmail.com). Het blijft voor altijd gratis voor iedereen. Eerder gepubliceerde versies houden de licentie waaronder ze zijn gepubliceerd.",
+  "changelog.e11730432e3f": "De licentieovereenkomst wordt bij de volgende start nog één keer getoond, omdat de tekst is gewijzigd."
 }

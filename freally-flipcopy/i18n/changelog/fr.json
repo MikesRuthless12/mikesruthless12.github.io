@@ -191,5 +191,9 @@
   "changelog.8f6fb4eb7f42": "Sécurité",
   "changelog.09dd8d0ea4e1": "L'éditeur ne charge que la page compilée dans le binaire, sous une Content Security Policy stricte ; son pont ne répond qu'au `POST` JSON de la page elle-même, refuse tout ce qui dépasse 64 Kio et tout chemin contenant `..`, et, avant l'acceptation du contrat, ne répond qu'à une liste autorisée de commandes. Les builds de publication n'ouvrent ni DevTools ni port de débogage à distance.",
   "changelog.e06fbd4d3359": "Aucun code réseau dans le plugin ni dans l'application autonome, vérifié par le compilateur (`clippy.toml`) et le graphe des dépendances (`scripts/check-denylist.mjs`).",
-  "changelog.70e17daefb45": "Les fichiers que Flipcopy conserve dans votre dossier de données d'application (la réponse au contrat et les préférences) sont lus avec une taille maximale et écrits de façon atomique, si bien qu'un fichier endommagé ou modifié à la main se charge avec les valeurs par défaut et qu'un plantage ne laisse jamais un demi-fichier."
+  "changelog.70e17daefb45": "Les fichiers que Flipcopy conserve dans votre dossier de données d'application (la réponse au contrat et les préférences) sont lus avec une taille maximale et écrits de façon atomique, si bien qu'un fichier endommagé ou modifié à la main se charge avec les valeurs par défaut et qu'un plantage ne laisse jamais un demi-fichier.",
+  "changelog.69c6a54708de": "[Non publié]",
+  "changelog.f3ec8e880a46": "Licence logicielle",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only depuis le 2026-12-04, avec une licence commerciale à code source fermé sur demande** (freallyproducts@gmail.com). Il reste gratuit pour tous, pour toujours. Les versions publiées avant gardent la licence sous laquelle elles ont été publiées.",
+  "changelog.e11730432e3f": "Le contrat de licence s'affiche une nouvelle fois au prochain démarrage, car son texte a changé."
 }

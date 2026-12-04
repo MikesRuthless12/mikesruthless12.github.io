@@ -65,7 +65,7 @@
   "honest.measured.body": "Każda liczba dotycząca dokładności to próg minimalny, którego musi dotrzymać każda kompilacja, zmierzony na zestawie testowym 30 loopów, stemów i plików MIDI: linia fortepianu odczytana z powrotem — 96% jej nut; dźwięki podstawowe akordów — 75% taktów; linia wokalu prowadzącego — 99% w jego tonacji. MP3 wciąż odczytuje się nieco inaczej niż odpowiadający mu WAV, a miękkie akordy padu nie są jeszcze odczytywane.",
   "honest.network.title": "Nigdy nie łączy się z siecią",
   "honest.network.body": "Wtyczka i samodzielna aplikacja nie zawierają żadnego kodu sieciowego, a bramka budowania kończy się niepowodzeniem, jeśli jakikolwiek zostanie dodany. Jedynym wyjątkiem jest sprawdzanie aktualizacji, wyłączone, dopóki się nie zgodzisz: osobny program odczytuje jeden publiczny plik, a Flipcopy tylko informuje, że wyszła nowa wersja.",
-  "footer.licence": "Oprogramowanie zastrzeżone — wszelkie prawa zastrzeżone. © Mike Weaver. Darmowe w użyciu na zawsze. Jeszcze nie open source.",
+  "footer.licence": "Wolne oprogramowanie na licencji GNU AGPL, wersja 3. © Mike Weaver. Darmowe w użyciu na zawsze.",
   "footer.yours": "Kopie, które tworzysz, należą do ciebie, o ile pliki, które skopiowałeś, były twoje do użycia. Autor Flipcopy nie rości sobie do nich żadnych praw własności.",
   "docs.intro": "To jest podręcznik Flipcopy: każda część okna, każde ustawienie i każdy klawisz, z opisanym zrzutem ekranu obok każdej procedury. Rośnie z każdą wersją.",
   "docs.start.title": "Pierwsze kroki",

@@ -191,5 +191,9 @@
   "changelog.8f6fb4eb7f42": "Keamanan",
   "changelog.09dd8d0ea4e1": "Antarmuka hanya memuat halaman yang dikompilasi ke dalam biner, di bawah Content Security Policy yang ketat; bridge-nya hanya menjawab `POST` JSON milik halaman itu sendiri, menolak apa pun yang lebih dari 64 KiB dan setiap jalur yang mengandung `..`, dan sebelum perjanjian diterima hanya menjawab perintah dalam daftar izin. Build rilis tidak membuka DevTools maupun port remote-debugging.",
   "changelog.e06fbd4d3359": "Tidak ada kode jaringan di plugin maupun aplikasi mandiri, diperiksa oleh compiler (`clippy.toml`) dan grafik dependensi (`scripts/check-denylist.mjs`).",
-  "changelog.70e17daefb45": "Berkas yang disimpan Flipcopy di folder data aplikasi Anda (jawaban perjanjian dan preferensi) dibaca dengan batas ukuran dan ditulis secara atomik, sehingga berkas yang rusak atau disunting manual dimuat sebagai nilai bawaan dan crash tidak pernah meninggalkan setengah berkas."
+  "changelog.70e17daefb45": "Berkas yang disimpan Flipcopy di folder data aplikasi Anda (jawaban perjanjian dan preferensi) dibaca dengan batas ukuran dan ditulis secara atomik, sehingga berkas yang rusak atau disunting manual dimuat sebagai nilai bawaan dan crash tidak pernah meninggalkan setengah berkas.",
+  "changelog.69c6a54708de": "[Belum dirilis]",
+  "changelog.f3ec8e880a46": "Lisensi",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only sejak 2026-12-04, dengan lisensi komersial sumber tertutup atas permintaan** (freallyproducts@gmail.com). Tetap gratis untuk semua orang, selamanya. Versi yang diterbitkan sebelumnya tetap memakai lisensi saat diterbitkan.",
+  "changelog.e11730432e3f": "Perjanjian lisensi ditampilkan sekali lagi saat aplikasi dimulai berikutnya, karena kata-katanya berubah."
 }

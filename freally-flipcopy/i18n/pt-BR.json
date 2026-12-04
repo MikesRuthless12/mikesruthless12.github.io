@@ -65,7 +65,7 @@
   "honest.downloads.body": "Nenhuma beta nesta página, nenhuma build de prévia, nenhum acesso antecipado. Uma copiadora que funciona pela metade é pior do que uma que ainda não existe.",
   "honest.network.title": "Ela nunca fica online",
   "honest.network.body": "O plugin e o aplicativo independente não contêm nenhum código de rede, e uma barreira de build falha se algum for adicionado. A única exceção é uma verificação de atualização que fica desligada até você dizer sim: um programa separado lê um único arquivo público, e o Flipcopy só avisa que saiu uma versão nova.",
-  "footer.licence": "Proprietário — Todos os direitos reservados. © Mike Weaver. Gratuito para usar, para sempre. Ainda não é de código aberto.",
+  "footer.licence": "Software livre sob a GNU AGPL, versão 3. © Mike Weaver. Gratuito para usar, para sempre.",
   "footer.yours": "As cópias que você faz são suas, na medida em que os arquivos que você copiou eram seus para usar. O autor do Flipcopy não reivindica nenhuma propriedade sobre elas.",
   "docs.intro": "Este é o manual do Flipcopy: cada parte da janela, cada configuração e cada tecla, com uma captura de tela anotada ao lado de cada procedimento. Ele cresce a cada versão.",
   "docs.start.title": "Primeiros passos",

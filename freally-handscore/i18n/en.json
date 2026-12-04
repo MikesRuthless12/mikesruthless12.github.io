@@ -209,7 +209,7 @@
   "featuresPage.why.rules.body": "Every part, every fingering and every movement comes from rules, with no model anywhere. The same style and the same seed give the same parts, every time.",
   "featuresPage.why.rules.title": "Rules, not a model",
   "featuresPage.why.title": "Why it is built the way it is",
-  "footer.licence": "Proprietary — All Rights Reserved. © 2026 Mike Weaver, trading as Havoc Software. Not open source.",
+  "footer.licence": "Free software under the GNU AGPL, version 3. © Mike Weaver. Free to use, forever.",
   "footer.yours": "The MIDI you generate and drag into your DAW is yours. Handscore's author claims no ownership of it.",
   "hero.chipStandalone": "Standalone",
   "hero.cycle": "Then drag it into your DAW.|Read every note.|Learn how it is played.",

@@ -178,7 +178,7 @@
   "featuresPage.why.rules.body": "每个声部、每种指法和每个动作都来自规则，任何地方都没有模型。相同的风格和相同的种子，每次都会得到相同的声部。",
   "featuresPage.why.rules.title": "规则，而非模型",
   "featuresPage.why.title": "为什么要这样构建",
-  "footer.licence": "专有软件——保留所有权利。© 2026 Mike Weaver，以 Havoc Software 的名义经营。并非开源。",
+  "footer.licence": "依据 GNU AGPL 第 3 版发布的自由软件。© Mike Weaver。永久免费使用。",
   "footer.yours": "你生成并拖进 DAW 的 MIDI 归你所有。Handscore 的作者不对其主张任何所有权。",
   "hero.chipStandalone": "独立应用",
   "hero.cycle": "然后把它拖进你的 DAW。|读懂每一个音符。|学会它是怎么弹的。",

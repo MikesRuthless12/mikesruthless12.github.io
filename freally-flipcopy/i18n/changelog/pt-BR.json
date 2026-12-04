@@ -191,5 +191,9 @@
   "changelog.8f6fb4eb7f42": "Segurança",
   "changelog.09dd8d0ea4e1": "O editor carrega só a página compilada no binário, sob uma Content Security Policy rigorosa; sua ponte responde só ao `POST` JSON da própria página, recusa qualquer coisa acima de 64 KiB e qualquer caminho com `..`, e antes de o contrato ser aceito responde só a uma lista de comandos permitidos. As builds de lançamento não abrem DevTools nem porta de depuração remota.",
   "changelog.e06fbd4d3359": "Nenhum código de rede no plugin ou no aplicativo independente, verificado pelo compilador (`clippy.toml`) e pelo grafo de dependências (`scripts/check-denylist.mjs`).",
-  "changelog.70e17daefb45": "Os arquivos que o Flipcopy guarda na sua pasta de dados de aplicativos (a resposta ao contrato e as preferências) são lidos com limite de tamanho e gravados de forma atômica, para que um arquivo danificado ou editado à mão carregue como os padrões e uma falha nunca deixe meio arquivo."
+  "changelog.70e17daefb45": "Os arquivos que o Flipcopy guarda na sua pasta de dados de aplicativos (a resposta ao contrato e as preferências) são lidos com limite de tamanho e gravados de forma atômica, para que um arquivo danificado ou editado à mão carregue como os padrões e uma falha nunca deixe meio arquivo.",
+  "changelog.69c6a54708de": "[Não lançado]",
+  "changelog.f3ec8e880a46": "Licença",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only desde 2026-12-04, com uma licença comercial de código fechado sob pedido** (freallyproducts@gmail.com). Continua gratuito para todos, para sempre. As versões publicadas antes mantêm a licença com que foram publicadas.",
+  "changelog.e11730432e3f": "O contrato de licença é mostrado mais uma vez na próxima inicialização, porque seu texto mudou."
 }

@@ -178,7 +178,7 @@
   "featuresPage.why.rules.body": "Her parti, her parmak düzeni ve her hareket kurallardan gelir; hiçbir yerde model yoktur. Aynı tarz ve aynı tohum değeri her seferinde aynı partileri verir.",
   "featuresPage.why.rules.title": "Model değil, kurallar",
   "featuresPage.why.title": "Neden böyle yapıldı",
-  "footer.licence": "Özel mülk yazılım — Tüm Hakları Saklıdır. © 2026 Mike Weaver, Havoc Software ticari adıyla. Açık kaynak değildir.",
+  "footer.licence": "GNU AGPL sürüm 3 kapsamında özgür yazılım. © Mike Weaver. Kullanımı sonsuza dek ücretsizdir.",
   "footer.yours": "Ürettiğiniz ve DAW'ınıza sürüklediğiniz MIDI sizindir. Handscore'un yazarı onun üzerinde hiçbir mülkiyet iddia etmez.",
   "hero.chipStandalone": "Bağımsız uygulama",
   "hero.cycle": "Sonra onu DAW'ınıza sürükleyin.|Her notayı okuyun.|Nasıl çalındığını öğrenin.",

@@ -65,7 +65,7 @@
   "honest.downloads.body": "Tidak ada beta di halaman ini, tidak ada build pratayang, tidak ada akses awal. Mesin fotokopi yang bekerja setengah-setengah lebih buruk daripada yang belum ada sama sekali.",
   "honest.network.title": "Ia tidak pernah daring",
   "honest.network.body": "Plugin dan aplikasi mandirinya sama sekali tidak berisi kode jaringan, dan sebuah gerbang build akan gagal jika ada yang ditambahkan. Satu-satunya pengecualian adalah pemeriksaan pembaruan yang mati sampai Anda menyetujuinya: program terpisah membaca satu berkas publik, dan Flipcopy hanya memberi tahu bahwa ada versi baru.",
-  "footer.licence": "Berpemilik — Seluruh Hak Dilindungi. © Mike Weaver. Gratis digunakan selamanya. Belum sumber terbuka.",
+  "footer.licence": "Perangkat lunak bebas di bawah GNU AGPL, versi 3. © Mike Weaver. Gratis digunakan selamanya.",
   "footer.yours": "Salinan yang Anda buat adalah milik Anda, sejauh berkas yang Anda salin memang milik Anda untuk digunakan. Pembuat Flipcopy tidak mengklaim kepemilikan atasnya.",
   "docs.intro": "Ini adalah panduan Flipcopy: setiap bagian jendela, setiap pengaturan, dan setiap tombol, dengan tangkapan layar beranotasi di samping setiap langkah. Panduan ini bertambah di setiap versi.",
   "docs.start.title": "Memulai",

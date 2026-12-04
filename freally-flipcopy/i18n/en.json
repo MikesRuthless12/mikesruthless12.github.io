@@ -309,7 +309,7 @@
   "featuresPage.why.tempo.body": "The plugin reads your project's tempo and never changes it, and every tempo Flipcopy prints names where it came from: the loop, the file, its name, your DAW, or you.",
   "featuresPage.why.tempo.title": "It follows your DAW",
   "featuresPage.why.title": "Why it is built the way it is",
-  "footer.licence": "Proprietary — All Rights Reserved. © Mike Weaver. Free to use, forever. Not open source yet.",
+  "footer.licence": "Free software under the GNU AGPL, version 3. © Mike Weaver. Free to use, forever.",
   "footer.yours": "The copies you make are yours, as far as the files you copied were yours to use. Flipcopy's author claims no ownership of them.",
   "hero.chipStandalone": "Standalone",
   "hero.cycle": "Drag the copy.|Drag the MIDI.|Drag the audio.",

@@ -1,4 +1,8 @@
 {
+  "changelog.69c6a54708de": "[Unreleased]",
+  "changelog.f3ec8e880a46": "Licence",
+  "changelog.aa782337ef3c": "**AGPL-3.0-only from 2026-12-04, with a closed-source commercial licence on request** (freallyproducts@gmail.com). It stays free for everyone, forever. Versions published before this keep the licence they were published with.",
+  "changelog.e11730432e3f": "The licence agreement is shown once more at the next start, since its wording changed.",
   "changelog.b459f6095def": "[1.0.0-beta] — 2026-10-24 — Beta: Hardened",
   "changelog.af3a7d02ce5b": "Every copy goes both ways, every edge the product promises to handle has a test, a crash fails one copy and never the window, and Flipcopy can now tell you when a new version is out, if you ask it to.",
   "changelog.6b02e0d363a4": "Added",
