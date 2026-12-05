@@ -1,5 +1,6 @@
 {
+  "changelog.2e1b3e36f6ed": "**Pengecualian antarmuka sistem** (2026-12-05, `SYSTEM-INTERFACE-EXCEPTION.md`): program yang berjalan di Freally OS, termasuk program Windows, macOS, dan Linux melalui lapisannya, boleh memakai lisensi apa pun yang dipilih pembuatnya. Freally OS sendiri tetap AGPL-3.0-only.",
   "changelog.69c6a54708de": "[Belum dirilis]",
-  "changelog.f3ec8e880a46": "Lisensi",
-  "changelog.aa782337ef3c": "**AGPL-3.0-only sejak 2026-12-04, dengan lisensi komersial sumber tertutup atas permintaan** (freallyproducts@gmail.com). Tetap gratis untuk semua orang, selamanya. Versi yang diterbitkan sebelumnya tetap memakai lisensi saat diterbitkan."
+  "changelog.aa782337ef3c": "**AGPL-3.0-only sejak 2026-12-04, dengan lisensi komersial sumber tertutup atas permintaan** (freallyproducts@gmail.com). Tetap gratis untuk semua orang, selamanya. Versi yang diterbitkan sebelumnya tetap memakai lisensi saat diterbitkan.",
+  "changelog.f3ec8e880a46": "Lisensi"
 }

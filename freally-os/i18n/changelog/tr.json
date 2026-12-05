@@ -1,5 +1,6 @@
 {
+  "changelog.2e1b3e36f6ed": "**Sistem arayüzü istisnası** (2026-12-05, `SYSTEM-INTERFACE-EXCEPTION.md`): Freally OS üzerinde çalışan programlar, katmanları aracılığıyla çalışan Windows, macOS ve Linux programları da dahil, yapımcılarının seçtiği herhangi bir lisansla sunulabilir. Freally OS'in kendisi AGPL-3.0-only olarak kalır.",
   "changelog.69c6a54708de": "[Yayımlanmadı]",
-  "changelog.f3ec8e880a46": "Lisans",
-  "changelog.aa782337ef3c": "**2026-12-04 itibarıyla AGPL-3.0-only; istek üzerine kapalı kaynak ticari lisans** (freallyproducts@gmail.com). Herkes için sonsuza dek ücretsiz kalır. Bundan önce yayımlanan sürümler, yayımlandıkları lisansı korur."
+  "changelog.aa782337ef3c": "**2026-12-04 itibarıyla AGPL-3.0-only; istek üzerine kapalı kaynak ticari lisans** (freallyproducts@gmail.com). Herkes için sonsuza dek ücretsiz kalır. Bundan önce yayımlanan sürümler, yayımlandıkları lisansı korur.",
+  "changelog.f3ec8e880a46": "Lisans"
 }

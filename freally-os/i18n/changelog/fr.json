@@ -1,5 +1,6 @@
 {
+  "changelog.2e1b3e36f6ed": "**L'exception d'interface système** (2026-12-05, `SYSTEM-INTERFACE-EXCEPTION.md`) : les programmes qui tournent sur Freally OS, y compris les programmes Windows, macOS et Linux via ses couches, peuvent être sous la licence de leur choix. Freally OS lui-même reste sous AGPL-3.0-only.",
   "changelog.69c6a54708de": "[Non publié]",
-  "changelog.f3ec8e880a46": "Licence logicielle",
-  "changelog.aa782337ef3c": "**AGPL-3.0-only depuis le 2026-12-04, avec une licence commerciale à code source fermé sur demande** (freallyproducts@gmail.com). Il reste gratuit pour tous, pour toujours. Les versions publiées avant gardent la licence sous laquelle elles ont été publiées."
+  "changelog.aa782337ef3c": "**AGPL-3.0-only depuis le 2026-12-04, avec une licence commerciale à code source fermé sur demande** (freallyproducts@gmail.com). Il reste gratuit pour tous, pour toujours. Les versions publiées avant gardent la licence sous laquelle elles ont été publiées.",
+  "changelog.f3ec8e880a46": "Licence logicielle"
 }

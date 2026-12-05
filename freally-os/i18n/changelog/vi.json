@@ -1,5 +1,6 @@
 {
+  "changelog.2e1b3e36f6ed": "**Ngoại lệ giao diện hệ thống** (2026-12-05, `SYSTEM-INTERFACE-EXCEPTION.md`): các chương trình chạy trên Freally OS, kể cả chương trình Windows, macOS và Linux chạy qua các lớp tương thích của nó, có thể dùng bất kỳ giấy phép nào do tác giả chọn. Bản thân Freally OS vẫn theo AGPL-3.0-only.",
   "changelog.69c6a54708de": "[Chưa phát hành]",
-  "changelog.f3ec8e880a46": "Giấy phép",
-  "changelog.aa782337ef3c": "**AGPL-3.0-only từ 2026-12-04, kèm giấy phép thương mại mã nguồn đóng theo yêu cầu** (freallyproducts@gmail.com). Vẫn miễn phí cho mọi người, mãi mãi. Các phiên bản phát hành trước đó giữ nguyên giấy phép khi được phát hành."
+  "changelog.aa782337ef3c": "**AGPL-3.0-only từ 2026-12-04, kèm giấy phép thương mại mã nguồn đóng theo yêu cầu** (freallyproducts@gmail.com). Vẫn miễn phí cho mọi người, mãi mãi. Các phiên bản phát hành trước đó giữ nguyên giấy phép khi được phát hành.",
+  "changelog.f3ec8e880a46": "Giấy phép"
 }

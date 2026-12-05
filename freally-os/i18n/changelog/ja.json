@@ -1,5 +1,6 @@
 {
+  "changelog.2e1b3e36f6ed": "**システムインターフェース例外** (2026-12-05、`SYSTEM-INTERFACE-EXCEPTION.md`)：Freally OS 上で動くプログラムは、互換レイヤーを通じて動く Windows、macOS、Linux のプログラムも含め、作者が選んだどのライセンスでも構いません。Freally OS 自体は AGPL-3.0-only のままです。",
   "changelog.69c6a54708de": "[未リリース]",
-  "changelog.f3ec8e880a46": "ライセンス",
-  "changelog.aa782337ef3c": "**2026-12-04 から AGPL-3.0-only。クローズドソースの商用ライセンスはご要望に応じて提供** (freallyproducts@gmail.com)。誰でも永久に無料のままです。これより前に公開されたバージョンは、公開時のライセンスのままです。"
+  "changelog.aa782337ef3c": "**2026-12-04 から AGPL-3.0-only。クローズドソースの商用ライセンスはご要望に応じて提供** (freallyproducts@gmail.com)。誰でも永久に無料のままです。これより前に公開されたバージョンは、公開時のライセンスのままです。",
+  "changelog.f3ec8e880a46": "ライセンス"
 }

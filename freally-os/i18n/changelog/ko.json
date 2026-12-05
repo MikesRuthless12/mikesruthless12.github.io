@@ -1,5 +1,6 @@
 {
+  "changelog.2e1b3e36f6ed": "**시스템 인터페이스 예외** (2026-12-05, `SYSTEM-INTERFACE-EXCEPTION.md`): Freally OS에서 실행되는 프로그램은 호환 계층을 통해 실행되는 Windows, macOS, Linux 프로그램을 포함해 제작자가 고른 어떤 라이선스든 사용할 수 있습니다. Freally OS 자체는 AGPL-3.0-only로 남습니다.",
   "changelog.69c6a54708de": "[미출시]",
-  "changelog.f3ec8e880a46": "라이선스",
-  "changelog.aa782337ef3c": "**2026-12-04부터 AGPL-3.0-only, 요청 시 비공개 소스 상용 라이선스 제공** (freallyproducts@gmail.com). 누구에게나 영원히 무료입니다. 이전에 공개된 버전은 공개 당시의 라이선스를 유지합니다."
+  "changelog.aa782337ef3c": "**2026-12-04부터 AGPL-3.0-only, 요청 시 비공개 소스 상용 라이선스 제공** (freallyproducts@gmail.com). 누구에게나 영원히 무료입니다. 이전에 공개된 버전은 공개 당시의 라이선스를 유지합니다.",
+  "changelog.f3ec8e880a46": "라이선스"
 }

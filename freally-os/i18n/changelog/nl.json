@@ -1,5 +1,6 @@
 {
+  "changelog.2e1b3e36f6ed": "**De uitzondering voor systeeminterfaces** (2026-12-05, `SYSTEM-INTERFACE-EXCEPTION.md`): programma's die op Freally OS draaien, ook Windows-, macOS- en Linux-programma's via de lagen ervan, mogen onder elke licentie vallen die hun makers kiezen. Freally OS zelf blijft AGPL-3.0-only.",
   "changelog.69c6a54708de": "[Nog niet uitgebracht]",
-  "changelog.f3ec8e880a46": "Licentie",
-  "changelog.aa782337ef3c": "**AGPL-3.0-only vanaf 2026-12-04, met een commerciële closed-sourcelicentie op aanvraag** (freallyproducts@gmail.com). Het blijft voor altijd gratis voor iedereen. Eerder gepubliceerde versies houden de licentie waaronder ze zijn gepubliceerd."
+  "changelog.aa782337ef3c": "**AGPL-3.0-only vanaf 2026-12-04, met een commerciële closed-sourcelicentie op aanvraag** (freallyproducts@gmail.com). Het blijft voor altijd gratis voor iedereen. Eerder gepubliceerde versies houden de licentie waaronder ze zijn gepubliceerd.",
+  "changelog.f3ec8e880a46": "Licentie"
 }
