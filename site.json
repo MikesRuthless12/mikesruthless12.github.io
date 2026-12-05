@@ -18,10 +18,10 @@
   "chips": ["Windows", "macOS", "Linux", "@hero.chipLanguages|18 languages"],
   "strings": {
     "site.tagline": "Desktop apps for producers and creators.",
-    "site.description": "Ten desktop apps for Windows, macOS and Linux: six for making music and four for the work around it. Free forever, with no ads.",
+    "site.description": "Freally Wavelyne for making music, four desktop apps for the work around it, and Freally OS, an operating system of its own. Free forever, with no ads.",
     "site.price": "Every Freally app is free, forever: no paid tiers, no ads, nothing to buy.",
-    "hero.badge": "Ten apps · one family",
-    "hero.cta.apps": "See the ten apps",
+    "hero.badge": "Five apps and an OS · one family",
+    "hero.cta.apps": "See them all",
     "about.title": "About Freally",
     "footer.rights": "© 2026 Mike Weaver. Free forever."
   }

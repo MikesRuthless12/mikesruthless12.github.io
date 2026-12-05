@@ -7,33 +7,19 @@
 <kit-hero>
   <kit-wordmark>Freally Products</kit-wordmark>
   <kit-headline data-i18n-html="hero.headline"><span class="hl-muted">Desktop apps</span> <span class="hl-bright">for producers and creators.</span></kit-headline>
-  <kit-lede data-i18n="hero.lede">Ten apps for Windows, macOS and Linux: six for making music, and four for the work around it. They run on your own computer, look like one family and speak eighteen languages.</kit-lede>
+  <kit-lede data-i18n="hero.lede">Freally Wavelyne for making music, four apps for the work around it, and Freally OS, an operating system of its own. The apps run on your own computer, on Windows, macOS and Linux; they look like one family and speak eighteen languages.</kit-lede>
 </kit-hero>
 
-<!-- ⚠ The order is the kit's FAMILY order. Each card opens that app's own site;
-     Takelight's links nowhere until its site is published. -->
+<!-- ⚠ Six products, the owner's list (2026-12-05: "Freally OS", "Freally Teleprompt",
+     "Freally Sourcerer", "Freally File Manager", "Freally Capture" and "Freally Wavelyne"
+     "and that is it"). MIDI Master, Flipcopy, Unloop, Handscore and Takelight are off the site
+     (Freally Bugs' publish.py RETIRED). Each card opens that product's own site. -->
 <kit-section id="products" label="kit.label.products">
   <h2 data-i18n="products.title">The apps</h2>
   <p class="lead" data-i18n="products.lead">Each one has its own site, in the same eighteen languages: what it does, how it compares with the commercial tools, and what is still to come.</p>
 
   <div class="prose"><h3 data-i18n="products.music">For making music</h3></div>
   <div class="cards">
-    <a class="card product-card" href="https://freallyproducts.com/freally-midi-master/">
-      <div class="card__body">
-        <img class="product-card__icon" src="kit/family/midi-master.png" alt="" width="56" height="56" />
-        <h3>Freally MIDI Master</h3>
-        <p data-i18n="products.midiMaster">Style-accurate MIDI, generated in your DAW, in your project's own key and tempo.</p>
-        <span class="more"><span data-i18n="products.visit">Visit the site</span><kit-icon name="arrow-right"></kit-icon></span>
-      </div>
-    </a>
-    <a class="card product-card" href="https://freallyproducts.com/freally-flipcopy/">
-      <div class="card__body">
-        <img class="product-card__icon" src="kit/family/flipcopy.png" alt="" width="56" height="56" />
-        <h3>Freally Flipcopy</h3>
-        <p data-i18n="products.flipcopy">A copy machine for your clips: audio in, MIDI out; MIDI in, audio out.</p>
-        <span class="more"><span data-i18n="products.visit">Visit the site</span><kit-icon name="arrow-right"></kit-icon></span>
-      </div>
-    </a>
     <a class="card product-card" href="https://freallyproducts.com/freally-wavelyne/">
       <div class="card__body">
         <img class="product-card__icon" src="kit/family/wavelyne.png" alt="" width="56" height="56" />
@@ -42,29 +28,6 @@
         <span class="more"><span data-i18n="products.visit">Visit the site</span><kit-icon name="arrow-right"></kit-icon></span>
       </div>
     </a>
-    <a class="card product-card" href="https://freallyproducts.com/freally-unloop/">
-      <div class="card__body">
-        <img class="product-card__icon" src="kit/family/unloop.png" alt="" width="56" height="56" />
-        <h3>Freally Unloop</h3>
-        <p data-i18n="products.unloop">Turns an 8-bar loop into a finished, arranged record.</p>
-        <span class="more"><span data-i18n="products.visit">Visit the site</span><kit-icon name="arrow-right"></kit-icon></span>
-      </div>
-    </a>
-    <a class="card product-card" href="https://freallyproducts.com/freally-handscore/">
-      <div class="card__body">
-        <img class="product-card__icon" src="kit/family/handscore.png" alt="" width="56" height="56" />
-        <h3>Freally Handscore</h3>
-        <p data-i18n="products.handscore">Watch realistic hands play your music on a real piano, then drag it into your DAW.</p>
-        <span class="more"><span data-i18n="products.visit">Visit the site</span><kit-icon name="arrow-right"></kit-icon></span>
-      </div>
-    </a>
-    <div class="card product-card">
-      <div class="card__body">
-        <img class="product-card__icon" src="kit/family/takelight.png" alt="" width="56" height="56" />
-        <h3>Freally Takelight</h3>
-        <p data-i18n="products.takelight">One vocal plugin that rebuilds the vocal chain behind an artist's records, with the receipts for every setting.</p>
-      </div>
-    </div>
   </div>
 
   <div class="prose"><h3 data-i18n="products.work">For the work around it</h3></div>
@@ -102,6 +65,18 @@
       </div>
     </a>
   </div>
+
+  <div class="prose"><h3 data-i18n="products.system">An operating system</h3></div>
+  <div class="cards">
+    <a class="card product-card" href="https://freallyproducts.com/freally-os/">
+      <div class="card__body">
+        <img class="product-card__icon" src="freally-os-icon.png" alt="" width="56" height="56" />
+        <h3>Freally OS</h3>
+        <p data-i18n="products.os">Freally OS starts in seconds, runs only what you asked for, and every line of it is written in-house.</p>
+        <span class="more"><span data-i18n="products.visit">Visit the site</span><kit-icon name="arrow-right"></kit-icon></span>
+      </div>
+    </a>
+  </div>
 </kit-section>
 
 <kit-section id="about" label="kit.label.about">
@@ -124,7 +99,7 @@
     </article>
     <article class="note">
       <h3><kit-icon name="layers"></kit-icon><span data-i18n="principles.family.title">One family</span></h3>
-      <p data-i18n="principles.family.body">One design and one set of controls across all ten apps, so what you learn in one carries over to the rest.</p>
+      <p data-i18n="principles.family.body">One design and one set of controls across every app, so what you learn in one carries over to the rest.</p>
     </article>
     <article class="note">
       <h3><kit-icon name="check"></kit-icon><span data-i18n="principles.honest.title">Honest about what's done</span></h3>
