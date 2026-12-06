@@ -79,6 +79,7 @@
     <p data-i18n="docs.shell.p1">Freally File Manager can add Copy with Freally File Manager and Move with Freally File Manager to the right-click menu: in Explorer on Windows, in Finder on macOS, and in Nautilus, Dolphin and Thunar on Linux. On Windows, Settings → Shell turns them on or off.</p>
     <p data-i18n="docs.shell.p2">Copy files as usual with Ctrl+C (Cmd+C on a Mac), then press Ctrl+Shift+V (Cmd+Shift+V on a Mac) anywhere: the files open in Freally File Manager's dialog. Change the shortcut or switch it off in Settings → General.</p>
     <p data-i18n="docs.shell.p3">On Windows you can go further: Intercept default copy handler, in Settings → Shell, routes Explorer's own copy and paste through Freally File Manager, and each paste then asks whether you want a plain system copy or a verified one. Revert to Windows copy handler undoes it in one click.</p>
+    <p data-i18n="docs.shell.p4">A copy Freally File Manager takes from Explorer runs in a small panel of its own, not the full window. Several copies hang one under another from the top right of the screen as a chain; drag any panel's bar, or use its arrow keys, to move them all. Expand shows a copy in the main window with its file list, and Back to the chain puts it in its place again. A clean copy says Done and leaves after two seconds; one with errors, skipped files or conflicts stays, marked, until you close it.</p>
   </section>
 
   <section>
@@ -97,7 +98,7 @@
 
   <section>
     <h2 id="server" data-i18n="docs.server.title">Run it as a file server</h2>
-    <p data-i18n="docs.server.p1">Freally File Manager can serve a folder to other computers over WebDAV, plain HTTP, an S3-compatible API or SFTP.</p>
+    <p data-i18n="docs.server.p1">Freally File Manager can serve a folder to other computers over WebDAV, plain HTTP or SFTP, and to programs on this computer over an S3-compatible API.</p>
     <ol>
       <li data-i18n="docs.server.s1">Open Settings → Server and tick the protocols to offer.</li>
       <li data-i18n="docs.server.s2">Set the bind address. The default, 127.0.0.1:8080, serves only this computer; 0.0.0.0:8080 or your network address serves others, once your firewall allows it.</li>
@@ -123,7 +124,7 @@
           </tr>
           <tr>
             <td>S3</td>
-            <td data-i18n="docs.server.s3client">The AWS command line, rclone or any S3 library, with the user name and password as the access key and secret</td>
+            <td data-i18n="docs.server.s3client">The AWS command line, rclone or any S3 library on this computer, sending no credentials (the AWS command line's --no-sign-request)</td>
           </tr>
           <tr>
             <td>SFTP</td>
@@ -132,7 +133,7 @@
         </tbody>
       </table>
     </div>
-    <p data-i18n="docs.server.p2">WebDAV and HTTP can run together on one address; S3 and SFTP each need a server of their own, and S3 needs a password or no authentication rather than a token.</p>
+    <p data-i18n="docs.server.p2">WebDAV and HTTP can run together on one address; S3 and SFTP each need a server of their own. S3 serves this computer only (127.0.0.1) and asks for no password: the way S3 signs its requests is patented, so Freally File Manager checks no signatures.</p>
     <p data-i18n="docs.server.p3">A server open to the network with no authentication can be read, and written unless it is read-only, by anything that can reach it. Beyond your own computer, always set a token or a password.</p>
     <p data-i18n="docs.server.p4">On a computer without a screen, the freally command does the same:</p>
     <pre><code>freally serve --webdav --root /data --bind 0.0.0.0:8080 --token &lt;token&gt;</code></pre>

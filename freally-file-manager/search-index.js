@@ -34,7 +34,7 @@ window.FREALLY_SEARCH_INDEX = [
  {
   "url": "features.html#server",
   "heading": "A built-in file server",
-  "text": "Serve any folder over WebDAV, HTTP, an S3-compatible API or SFTP, from Settings or the freally serve command, read-only if you like, behind a token or a password, with a Prometheus metrics endpoint."
+  "text": "Serve any folder over WebDAV, HTTP or SFTP, behind a token or a password, or over an S3-compatible API to programs on this computer, from Settings or the freally serve command, read-only if you like, with a Prometheus metrics endpoint."
  },
  {
   "url": "features.html#library",
@@ -104,7 +104,7 @@ window.FREALLY_SEARCH_INDEX = [
  {
   "url": "documentation.html#shell",
   "heading": "Right-click menus and the paste shortcut",
-  "text": "Freally File Manager can add Copy with Freally File Manager and Move with Freally File Manager to the right-click menu: in Explorer on Windows, in Finder on macOS, and in Nautilus, Dolphin and Thunar on Linux. On Windows, Settings → Shell turns them on or off. Copy files as usual with Ctrl+C (Cmd+C on a Mac), then press Ctrl+Shift+V (Cmd+Shift+V on a Mac) anywhere: the files open in Freally File Manager's dialog. Change the shortcut or switch it off in Settings → General. On Windows you can go further: Intercept default copy handler, in Settings → Shell, routes Explorer's own copy and paste through Freally File Manager, and each paste then asks whether you want a plain system copy or a verified one. Revert to Windows copy handler undoes it in one click."
+  "text": "Freally File Manager can add Copy with Freally File Manager and Move with Freally File Manager to the right-click menu: in Explorer on Windows, in Finder on macOS, and in Nautilus, Dolphin and Thunar on Linux. On Windows, Settings → Shell turns them on or off. Copy files as usual with Ctrl+C (Cmd+C on a Mac), then press Ctrl+Shift+V (Cmd+Shift+V on a Mac) anywhere: the files open in Freally File Manager's dialog. Change the shortcut or switch it off in Settings → General. On Windows you can go further: Intercept default copy handler, in Settings → Shell, routes Explorer's own copy and paste through Freally File Manager, and each paste then asks whether you want a plain system copy or a verified one. Revert to Windows copy handler undoes it in one click. A copy Freally File Manager takes from Explorer runs in a small panel of its own, not the full window. Several copies hang one under another from the top right of the screen as a chain; drag any panel's bar, or use its arrow keys, to move them all. Expand shows a copy in the main window with its file list, and Back to the chain puts it in its place again. A clean copy says Done and leaves after two seconds; one with errors, skipped "
  },
  {
   "url": "documentation.html#library",
@@ -119,7 +119,7 @@ window.FREALLY_SEARCH_INDEX = [
  {
   "url": "documentation.html#server",
   "heading": "Run it as a file server",
-  "text": "Freally File Manager can serve a folder to other computers over WebDAV, plain HTTP, an S3-compatible API or SFTP. Open Settings → Server and tick the protocols to offer. Set the bind address. The default, 127.0.0.1:8080, serves only this computer; 0.0.0.0:8080 or your network address serves others, once your firewall allows it. Choose the served folder, tick Read-only if nothing should be uploaded or deleted, and choose the authentication: none, a bearer token, or a user name and password. Click Start server. The status line shows the address, and a Metrics link points to the Prometheus endpoint. Stop server, or quitting the app, stops it. Protocol Connect with WebDAV Map a network drive in Windows, Connect to Server in Finder, GNOME Files or davfs2 HTTP A web browser, curl or wget S3 The AWS command line, rclone or any S3 library, with the user name and password as the access key and secret SFTP sftp, scp, FileZilla, WinSCP or rclone WebDAV and HTTP can run together on one address; S3 and SFTP each need a server of their own, and S3 needs a password or no authentication rather than a token. A server open to the network with no authentication can be read, and written unless it is r"
+  "text": "Freally File Manager can serve a folder to other computers over WebDAV, plain HTTP or SFTP, and to programs on this computer over an S3-compatible API. Open Settings → Server and tick the protocols to offer. Set the bind address. The default, 127.0.0.1:8080, serves only this computer; 0.0.0.0:8080 or your network address serves others, once your firewall allows it. Choose the served folder, tick Read-only if nothing should be uploaded or deleted, and choose the authentication: none, a bearer token, or a user name and password. Click Start server. The status line shows the address, and a Metrics link points to the Prometheus endpoint. Stop server, or quitting the app, stops it. Protocol Connect with WebDAV Map a network drive in Windows, Connect to Server in Finder, GNOME Files or davfs2 HTTP A web browser, curl or wget S3 The AWS command line, rclone or any S3 library on this computer, sending no credentials (the AWS command line's --no-sign-request) SFTP sftp, scp, FileZilla, WinSCP or rclone WebDAV and HTTP can run together on one address; S3 and SFTP each need a server of their own. S3 serves this computer only (127.0.0.1) and asks for no password: the way S3 signs its requests "
  },
  {
   "url": "documentation.html#migrate",
@@ -185,6 +185,21 @@ window.FREALLY_SEARCH_INDEX = [
   "url": "documentation.html#privacy",
   "heading": "Privacy and the network",
   "text": "Freally File Manager has no account and no telemetry. The telemetry switch in its settings is permanently off: a value written into the settings file by hand is ignored. Copying, moving and verifying files on your own drives make no network requests. The app goes online for the things you set up, such as the file server or testing a cloud account, and to check for updates when it starts, at most once a day. The update check reads only the list of releases, sends none of your files or paths, and can be switched off in Settings → Updates. It contains no AI: everything it decides comes from checksums, sizes and timestamps, and no machine-learning library is part of it."
+ },
+ {
+  "url": "changelog.html#unreleased-changed-nothing-of-anyone-else-s-the-owner-s-choices-2026-12-05",
+  "heading": "Changed: nothing of anyone else's (the owner's choices, 2026-12-05)",
+  "text": "A check of the whole app for patents, copyright and trademarks ( docs/legal-review.md ) found four features that came near patents in force. The owner chose how each changes: The S3 server serves only programs on this computer, without a password. It no longer checks request signatures, whose method (AWS Signature V4) is patented, and it refuses any request a web page makes, so a site open in your browser can't reach it. Amazon S3, Cloudflare R2, Backblaze B2 and Google Cloud Storage are held as destinations. They stay listed in Settings, marked as not available, and sign nothing; Google Drive, OneDrive, Dropbox, Azure, WebDAV, FTP, SFTP and folders work as before. The phone companion always connects the phone and the PC directly. Its traffic is never relayed through a server; a network that blocks a direct connection says so. A copy onto the drive the app keeps its data on keeps no resume record. If the app stops mid-copy, re-running it from History skips the files already copied and redoes the rest; copies to other drives resume mid-file as before. Also: every published test value and the website's fonts are credited in THIRD-PARTY-NOTICES.md , and the app's descriptions no longe"
+ },
+ {
+  "url": "changelog.html#unreleased-added",
+  "heading": "Added",
+  "text": "The copy chain. Every copy Freally takes from Explorer (a paste, a drag handed over, or the paste chooser answered Freally File Manager ) runs in a small panel of its own instead of the full window. The panels hang one under another from the top right of the screen, and dragging any panel's bar (or its arrow keys) moves them all. Expand shows the copy in the main window with its file list; Back to the chain puts it in its place again. A clean copy says Done for two seconds and leaves; one with errors, skipped files or conflicts stays, marked, until you close it. A copy never starts with the intro."
+ },
+ {
+  "url": "changelog.html#unreleased-fixed",
+  "heading": "Fixed",
+  "text": "Settings no longer loses a change made just as it opens. Settings showed its last copy of your settings at once when reopened, and its fresh read, landing a moment later, put back anything changed meanwhile. It now shows Loading until the read lands. A job cut short by a crash or a reboot no longer stays Running in History for good. At the next start it is marked Interrupted , and running it again from History skips the files already copied whole. Settings ▸ Accessibility reaches every window. Text size, colour vision, high contrast and reduced motion applied to the main window only; the copy chain's panels, the paste chooser and the drop stack now follow them too."
  },
  {
   "url": "changelog.html#unreleased-licence",
